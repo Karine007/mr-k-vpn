@@ -4,9 +4,9 @@ Fast and simple VPN for Android. 🇨🇲
 
 ## ⬇️ Download
 
-**[Download Mr. K VPN (APK)](https://github.com/karine007/mr-k-vpn/releases/latest/download/mr-k-vpn.apk)**
+**[Download Mr. K VPN (APK)](https://github.com/karine007/mr-k-vpn/raw/main/mr-k-vpn.apk)**
 
-This link always gives the newest version.
+Version **1.2.0** · works on all Android phones (Android 7 and newer). This link always gives the newest version.
 
 ## How to install
 
