@@ -1,6 +1,6 @@
 {
-  "version": "1.2.2",
+  "version": "1.2.3",
   "url": "https://github.com/karine007/mr-k-vpn/raw/main/mr-k-vpn.apk",
-  "notes_en": "Fixes installing the update over older versions. Update the app in one tap from inside the app.",
-  "notes_fr": "Corrige l'installation par-dessus les anciennes versions. Mettez l'appli à jour en un geste depuis l'appli."
+  "notes_en": "Share & win: the flyer now comes with the download link and the WhatsApp group link.",
+  "notes_fr": "Partage et gagne : l'affiche est partagée avec le lien de téléchargement et le lien du groupe WhatsApp."
 }
