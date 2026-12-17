@@ -1,6 +1,6 @@
 {
-  "version": "1.2.4",
+  "version": "1.2.5",
   "url": "https://github.com/karine007/mr-k-vpn/raw/main/mr-k-vpn.apk",
-  "notes_en": "Buying a plan: add a screenshot of the payment message (the transaction ID is now optional). New in Settings: invite friends with your referral code and earn 1 GB for each friend who enters it.",
-  "notes_fr": "Achat de forfait : ajoute une capture du message de paiement (l'identifiant de transaction est maintenant facultatif). Nouveau dans Paramètres : invite tes amis avec ton code de parrainage et gagne 1 Go pour chaque ami qui l'entre."
+  "notes_en": "Clearer message when the server is not yet updated. Buying a plan: add a screenshot of the payment message. Settings: invite friends with your referral code and earn 1 GB per friend.",
+  "notes_fr": "Message plus clair quand le serveur n'est pas encore à jour. Achat de forfait : ajoute une capture du message de paiement. Paramètres : invite tes amis avec ton code de parrainage et gagne 1 Go par ami."
 }
