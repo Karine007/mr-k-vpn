@@ -1,6 +1,6 @@
 {
-  "version": "1.2.3",
+  "version": "1.2.4",
   "url": "https://github.com/karine007/mr-k-vpn/raw/main/mr-k-vpn.apk",
-  "notes_en": "Share & win: the flyer now comes with the download link and the WhatsApp group link.",
-  "notes_fr": "Partage et gagne : l'affiche est partagée avec le lien de téléchargement et le lien du groupe WhatsApp."
+  "notes_en": "Buying a plan: add a screenshot of the payment message (the transaction ID is now optional). New in Settings: invite friends with your referral code and earn 1 GB for each friend who enters it.",
+  "notes_fr": "Achat de forfait : ajoute une capture du message de paiement (l'identifiant de transaction est maintenant facultatif). Nouveau dans Paramètres : invite tes amis avec ton code de parrainage et gagne 1 Go pour chaque ami qui l'entre."
 }
