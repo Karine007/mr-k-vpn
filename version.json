@@ -1,6 +1,6 @@
 {
-  "version": "1.2.5",
+  "version": "1.2.6",
   "url": "https://github.com/karine007/mr-k-vpn/raw/main/mr-k-vpn.apk",
-  "notes_en": "Clearer message when the server is not yet updated. Buying a plan: add a screenshot of the payment message. Settings: invite friends with your referral code and earn 1 GB per friend.",
-  "notes_fr": "Message plus clair quand le serveur n'est pas encore à jour. Achat de forfait : ajoute une capture du message de paiement. Paramètres : invite tes amis avec ton code de parrainage et gagne 1 Go par ami."
+  "notes_en": "MTN / SNI mode: clear message when the server port does not accept SSL/TLS. Payment screenshots and referral codes from 1.2.4.",
+  "notes_fr": "Mode MTN / SNI : message clair quand le port du serveur n'accepte pas le SSL/TLS. Captures de paiement et codes de parrainage de la 1.2.4."
 }
