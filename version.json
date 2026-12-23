@@ -1,6 +1,6 @@
 {
-  "version": "1.3.4",
+  "version": "1.3.5",
   "url": "https://github.com/karine007/mr-k-vpn/raw/main/mr-k-vpn.apk",
-  "notes_en": "Payload section: always connects with your payload (no more connecting without it), works with every server, and has a Port field (443 by default, quick 80 / 8080 / 8880). Clear messages when a port or payload is refused.",
-  "notes_fr": "Section Payload : se connecte toujours avec votre payload (plus de connexion sans lui), marche avec tous les serveurs et a un champ Port (443 par défaut, raccourcis 80 / 8080 / 8880). Messages clairs quand un port ou un payload est refusé."
+  "notes_en": "Payload section and ready configs get an SSL/TLS option: open an SSL connection first (like HTTPS) and send the payload inside it, with an optional SNI. Works with any server.",
+  "notes_fr": "La section Payload et les configurations prêtes ont une option SSL/TLS : ouvrir d'abord une connexion SSL (comme HTTPS) et envoyer le payload dedans, avec un SNI facultatif. Marche avec tout serveur."
 }
