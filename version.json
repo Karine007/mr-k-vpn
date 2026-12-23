@@ -1,6 +1,6 @@
 {
-  "version": "1.3.1",
+  "version": "1.3.2",
   "url": "https://github.com/karine007/mr-k-vpn/raw/main/mr-k-vpn.apk",
-  "notes_en": "Sharing now puts the Mr. K WhatsApp channel link first (plus group, Facebook and Telegram if set), each tappable. New button: share the links only, without the picture.",
-  "notes_fr": "Le partage met maintenant le lien de la chaîne WhatsApp de Mr. K en premier (plus le groupe, Facebook et Telegram s'ils sont réglés), chacun cliquable. Nouveau bouton : partager seulement les liens, sans l'image."
+  "notes_en": "Every server list (SSH, SNI, Payload) now shows all servers. Servers that cannot be used in a section are marked with a lock and the reason.",
+  "notes_fr": "Toutes les listes de serveurs (SSH, SNI, Payload) affichent maintenant tous les serveurs. Ceux qui ne peuvent pas servir dans une section sont marqués d'un cadenas avec la raison."
 }
