@@ -1,6 +1,6 @@
 {
-  "version": "1.3.2",
+  "version": "1.3.3",
   "url": "https://github.com/karine007/mr-k-vpn/raw/main/mr-k-vpn.apk",
-  "notes_en": "Every server list (SSH, SNI, Payload) now shows all servers. Servers that cannot be used in a section are marked with a lock and the reason.",
-  "notes_fr": "Toutes les listes de serveurs (SSH, SNI, Payload) affichent maintenant tous les serveurs. Ceux qui ne peuvent pas servir dans une section sont marqués d'un cadenas avec la raison."
+  "notes_en": "Payload fixed and forced: works with any server (SSH, VLESS, VMess, Trojan), handles proxy answers, WebSocket fronts and pages, and if the server refuses the payload the app still connects without it and tells you.",
+  "notes_fr": "Payload corrigé et forcé : marche avec tout serveur (SSH, VLESS, VMess, Trojan), gère les réponses des proxys, les fronts WebSocket et les pages, et si le serveur refuse le payload l'appli se connecte quand même sans lui et vous le dit."
 }
