@@ -1,6 +1,6 @@
 {
-  "version": "1.3.3",
+  "version": "1.3.4",
   "url": "https://github.com/karine007/mr-k-vpn/raw/main/mr-k-vpn.apk",
-  "notes_en": "Payload fixed and forced: works with any server (SSH, VLESS, VMess, Trojan), handles proxy answers, WebSocket fronts and pages, and if the server refuses the payload the app still connects without it and tells you.",
-  "notes_fr": "Payload corrigé et forcé : marche avec tout serveur (SSH, VLESS, VMess, Trojan), gère les réponses des proxys, les fronts WebSocket et les pages, et si le serveur refuse le payload l'appli se connecte quand même sans lui et vous le dit."
+  "notes_en": "Payload section: always connects with your payload (no more connecting without it), works with every server, and has a Port field (443 by default, quick 80 / 8080 / 8880). Clear messages when a port or payload is refused.",
+  "notes_fr": "Section Payload : se connecte toujours avec votre payload (plus de connexion sans lui), marche avec tous les serveurs et a un champ Port (443 par défaut, raccourcis 80 / 8080 / 8880). Messages clairs quand un port ou un payload est refusé."
 }
