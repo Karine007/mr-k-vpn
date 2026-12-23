@@ -1,6 +1,6 @@
 {
-  "version": "1.3.0",
+  "version": "1.3.1",
   "url": "https://github.com/karine007/mr-k-vpn/raw/main/mr-k-vpn.apk",
-  "notes_en": "MTN tab: new \"Ready\" configurations from Mr. K (just press START), and a new Payload section (SSH + HTTP payload, optional proxy) next to SNI.",
-  "notes_fr": "Onglet MTN : nouvelles configurations « Prêtes » de Mr. K (appuyez simplement sur DÉMARRER) et nouvelle section Payload (SSH + payload HTTP, proxy facultatif) à côté du SNI."
+  "notes_en": "Sharing now puts the Mr. K WhatsApp channel link first (plus group, Facebook and Telegram if set), each tappable. New button: share the links only, without the picture.",
+  "notes_fr": "Le partage met maintenant le lien de la chaîne WhatsApp de Mr. K en premier (plus le groupe, Facebook et Telegram s'ils sont réglés), chacun cliquable. Nouveau bouton : partager seulement les liens, sans l'image."
 }
